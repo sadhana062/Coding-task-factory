@@ -1,0 +1,30 @@
+# Environments & Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Runtime Storage & Generated Artifacts
+storage/*.db
+storage/*.sqlite*
+storage/repositories/
+storage/sample_repo/
+generated_tasks/
+reports/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
